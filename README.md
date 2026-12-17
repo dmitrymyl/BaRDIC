@@ -28,5 +28,5 @@ If you use BaRDIC in your work, please cite our paper:
 BaRDIC: robust peak calling for RNA-DNA interaction data
 Dmitry E. Mylarshchikov, Arina I. Nikolskaya, Olesja D. Bogomaz, Anastasia A. Zharikova, Andrey A. Mironov
 NAR Genomics and Bioinformatics 2024
-[https://www.biorxiv.org/content/10.1101/2023.09.21.558815](https://doi.org/10.1093/nargab/lqae054)
+https://doi.org/10.1093/nargab/lqae054
 ```
