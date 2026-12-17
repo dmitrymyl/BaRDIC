@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use BaRDIC, please cite the article below."
+title: "BaRDIC: Binomial RNA-DNA interaction caller"
+type: software
+authors:
+  - family-names: Mylarshchikov
+    given-names: Dmitry E.
+    orcid: "https://orcid.org/0000-0002-3683-1725"
+version: 0.6.0
+license: MIT
+repository-code: "https://github.com/dmitrymyl/BaRDIC"
+keywords:
+  - RNA-DNA interactions
+  - peak calling
+  - chromatin
+preferred-citation:
+  type: article
+  title: "BaRDIC: robust peak calling for RNA-DNA interaction data"
+  authors:
+    - family-names: Mylarshchikov
+      given-names: Dmitry E.
+      orcid: "https://orcid.org/0000-0002-3683-1725"
+    - family-names: Nikolskaya
+      given-names: Arina I.
+    - family-names: Bogomaz
+      given-names: Olesja D.
+    - family-names: Zharikova
+      given-names: Anastasia A.
+    - family-names: Mironov
+      given-names: Andrey A.
+  journal: "NAR Genomics and Bioinformatics"
+  volume: 6
+  issue: 2
+  start: lqae054
+  year: 2024
+  doi: 10.1093/nargab/lqae054
